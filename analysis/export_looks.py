@@ -23,15 +23,15 @@ import colour_space as cs  # noqa: E402
 NODE_OFFSET = -4.0
 NODE_STEP = 1.0 / 8192
 LOOKS = [  # (fit name, id, display name, film simulation as the camera names it)
-    ("provia", "provia", "Standard (PROVIA)", "PROVIA/STANDARD"),
-    ("velvia", "velvia", "Vivid (Velvia)", "Velvia/VIVID"),
-    ("astia", "astia", "Soft (ASTIA)", "ASTIA/SOFT"),
-    ("classic_chrome", "classic-chrome", "Muted (Classic Chrome)", "CLASSIC CHROME"),
-    ("pro_neg_hi", "pro-neg-hi", "Portrait Hi (PRO Neg. Hi)", "PRO Neg. Hi"),
-    ("pro_neg_std", "pro-neg-std", "Portrait (PRO Neg. Std)", "PRO Neg. Std"),
-    ("eterna", "eterna", "Cinema (ETERNA)", "ETERNA/CINEMA"),
-    ("classic_neg", "classic-neg", "Negative (Classic Neg.)", "CLASSIC Neg."),
-    ("eterna_bleach_bypass", "eterna-bleach-bypass", "Bleach Bypass (ETERNA Bleach Bypass)", "ETERNA BLEACH BYPASS"),
+    ("provia", "provia", "Standard", "PROVIA/STANDARD"),
+    ("velvia", "velvia", "Vivid", "Velvia/VIVID"),
+    ("astia", "astia", "Soft", "ASTIA/SOFT"),
+    ("classic_chrome", "classic-chrome", "Muted", "CLASSIC CHROME"),
+    ("pro_neg_hi", "pro-neg-hi", "Portrait Hi", "PRO Neg. Hi"),
+    ("pro_neg_std", "pro-neg-std", "Portrait", "PRO Neg. Std"),
+    ("eterna", "eterna", "Cinema", "ETERNA/CINEMA"),
+    ("classic_neg", "classic-neg", "Negative", "CLASSIC Neg."),
+    ("eterna_bleach_bypass", "eterna-bleach-bypass", "Bleach Bypass", "ETERNA BLEACH BYPASS"),
 ]
 
 
